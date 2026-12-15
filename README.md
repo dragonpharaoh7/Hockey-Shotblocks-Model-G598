@@ -2,6 +2,11 @@
 
 Groundwork for a model of shot blocking in NCAA Division I men's ice hockey. This notebook builds a small Python client for the NCAA stats API and walks from the sport list down to a single game's play-by-play feed, which is the raw material a shot-block model needs.
 
+## Report and presentation
+
+- [Expected Goals Saved: report (PDF)](docs/Expected_Goals_Saved_Report.pdf)
+- [Expected Goals Saved: slide deck (PDF)](docs/Expected_Goals_Saved_Deck.pdf)
+
 ## What the notebook does
 
 1. Opens an authenticated session against the NCAA stats API (`stats.ncaa.org/api/v1`).
