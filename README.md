@@ -1,6 +1,6 @@
-# NCAA Men's Ice Hockey Play-by-Play: Data Access for a Shot-Block Model
+# College Hockey Shot Blocking: Expected Goals Saved
 
-Groundwork for a model of shot blocking in NCAA Division I men's ice hockey. This notebook builds a small Python client for the NCAA stats API and walks from the sport list down to a single game's play-by-play feed, which is the raw material a shot-block model needs.
+Groundwork for a model of shot blocking in Division I men's college ice hockey. This notebook builds a small Python client for a college hockey stats API and walks from the sport list down to a single game's play-by-play feed, which is the raw material a shot-block model needs.
 
 ## Report and presentation
 
@@ -9,9 +9,9 @@ Groundwork for a model of shot blocking in NCAA Division I men's ice hockey. Thi
 
 ## What the notebook does
 
-1. Opens an authenticated session against the NCAA stats API (`stats.ncaa.org/api/v1`).
-2. Pages through every sport and finds men's ice hockey (sport code `MIH`).
-3. Pulls the seasons for MIH, then the contests in a season.
+1. Opens an authenticated session against the stats API.
+2. Pages through every sport and finds men's ice hockey.
+3. Pulls the seasons for men's ice hockey, then the contests in a season.
 4. Pulls the play-by-play for one contest and tabulates every `play_action_type` and sub-type. One sample game has 13 action types, including `shot`, `block`, `save`, `goal`, `faceoff` and `penalty`.
 5. Ends with a generic endpoint explorer for any path in the API's Swagger docs.
 
