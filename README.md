@@ -20,11 +20,11 @@ Groundwork for a model of shot blocking in Division I men's college ice hockey. 
 ```bash
 pip install requests pandas
 cp .env.example .env   # then put your own key in .env
-export NCAA_API_KEY=your_key_here
-jupyter notebook ncaa_stats.ipynb
+export STATS_API_KEY=your_key_here
+jupyter notebook college_hockey_stats.ipynb
 ```
 
-The notebook reads the key from the `NCAA_API_KEY` environment variable. No key is stored in this repository.
+The notebook reads the key from the `STATS_API_KEY` environment variable. No key is stored in this repository.
 
 ## Next steps
 
